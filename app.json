@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "calculaDistancia_app",
+    "slug": "calculaDistancia_app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "calculadistanciaapp",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.maru8080.calculaDistancia-app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#636DF8"
+      },
+      "package": "com.maru8080.calculaDistancia_app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF",
+          "dark": {
+            "backgroundColor": "#6E89ED"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "7d7e1e81-2e31-4917-be8a-3a6ede74f8aa"
+      }
+    },
+    "owner": "maru8080"
+  }
+}
